@@ -4,6 +4,7 @@ To run unit-tests, real world APNS certificates must be provided. This could be 
 
 ```js
 {
+  "dotapns_tests_p8_path": "REPLACE_TO_PATH_OF_YOUR_P8_CERTIFICATE_FILE",
   "dotapns_tests_p8_contents" : "REPLACE_WITH_YOUR_P8_CERTIFICATE_CONTENTS",
   "dotapns_tests_p12_base64enc" : "REPLACE_WITH_YOUR_P12_CERTIFICATE_RAW_CERT_DATA_BASE64ENCODED"
 }
@@ -20,6 +21,7 @@ Console.WriteLine(base64);
 
 2. Instead of specifying contents in env.json file, environment variables can be used:
 
+* `dotapns_tests_p8_path`
 * `dotapns_tests_p8_contents`
 * `dotapns_tests_p12_base64enc`
 
